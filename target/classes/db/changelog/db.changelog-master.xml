@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+    http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.24.xsd">
+
+    <changeSet id="1" author="axel">
+        <createTable tableName="INGRESOS">
+            <column name="id" type="INT" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="concepto" type="VARCHAR(100)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="monto" type="DOUBLE">
+                <constraints nullable="false"/>
+            </column>
+            <column name="paso_simulacion" type="INT">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+
+
+            <createTable tableName="GASTOS">
+                <column name="id" type="INT" autoIncrement="true">
+                    <constraints primaryKey="true" nullable="false"/>
+                </column>
+                <column name="concepto" type="VARCHAR(100)">
+                    <constraints nullable="false"/>
+                </column>
+                <column name="monto" type="DOUBLE">
+                    <constraints nullable="false"/>
+                </column>
+                <column name="paso_simulacion" type="INT">
+                    <constraints nullable="false"/>
+                </column>
+            </createTable>
+            
+
+                    <createTable tableName="HISTORIAL_EVENTOS">
+                        <column name="id" type="INT" autoIncrement="true">
+                            <constraints primaryKey="true" nullable="false"/>
+                        </column>
+                        <column name="tipo_evento" type="VARCHAR(100)">
+                            <constraints nullable="false"/>
+                        </column>
+                        <column name="descripcion" type="VARCHAR(255)">
+                            <constraints nullable="false"/>
+                        </column>
+                        <column name="paso_simulacion" type="INT">
+                            <constraints nullable="false"/>
+                        </column>
+                    </createTable>
+                </changeSet>
+
+</databaseChangeLog>

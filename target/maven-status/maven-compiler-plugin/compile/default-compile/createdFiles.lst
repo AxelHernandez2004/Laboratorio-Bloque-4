@@ -1,0 +1,13 @@
+com\parque\dinos\model\Turista.class
+com\parque\dinos\config\ConexionDB.class
+com\parque\dinos\repository\GastoRepository.class
+com\parque\dinos\Main.class
+com\parque\dinos\config\ConfigService.class
+com\parque\dinos\model\Dinosaurio.class
+com\parque\dinos\model\Herbivoro.class
+com\parque\dinos\model\Carnivoro.class
+com\parque\dinos\model\Zona.class
+com\parque\dinos\service\ParqueService.class
+com\parque\dinos\repository\IngresoRepository.class
+com\parque\dinos\repository\EventoRepository.class
+com\parque\dinos\simulation\SimulationEngine.class
